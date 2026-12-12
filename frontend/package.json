@@ -11,10 +11,10 @@
   "dependencies": {
     "@hookform/resolvers": "^3.3.2",
     "@nextui-org/react": "^2.2.9",
-    "axios": "^1.6.2",
+    "axios": "^1.20.0",
     "framer-motion": "^10.16.12",
-    "nanoid": "^5.0.4",
-    "next": "^15.5.29",
+    "nanoid": "^5.1.16",
+    "next": "^16.5.1",
     "react": "^18",
     "react-dom": "^18",
     "react-hook-form": "^7.48.2",
@@ -26,13 +26,13 @@
     "@types/react": "^18",
     "@types/react-dom": "^18",
     "autoprefixer": "^10.0.1",
-    "cypress": "^13.6.0",
+    "cypress": "^16.5.1",
     "eslint": "^8",
     "eslint-config-next": "^15.5.29",
     "postcss": "^8",
     "prettier": "3.1.0",
     "tailwindcss": "^3.3.0",
     "typescript": "^5",
-    "webpack": "^5.89.0"
+    "webpack": "^5.104.1"
   }
 }
